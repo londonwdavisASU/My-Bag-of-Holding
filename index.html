@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bag of Holding | Shop</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav>
+    <h1>🏠 My Bag of Holding</h1>
+    <ul>
+      <li><a href="index.html">🏠 Shop</a></li>
+      <li><a href="cart.html">🛒 Cart</a></li>
+      <li><a href="inventory.html">🎒 Inventory</a></li>
+      <li><a href="about.html">📜 About</a></li>
+    </ul>
+<div class="gold-tracker">
+  <span id="gold-amount">Gold: 100</span>
+  <input type="number" id="gold-input" placeholder="Enter Gold" min="0" style="width:80px;padding:2px 4px;border-radius:4px;border:none;">
+  <button id="update-gold">Update</button>
+</div>
+  </nav>
+
+  <main id="shop-container">
+  <h2>Explore the Markets</h2>
+
+  <!-- BIG CITY: Waterdeep -->
+  <section class="city" id="waterdeep">
+    <h3>🌆 Waterdeep</h3>
+    <div class="shops">
+
+      <!-- Shop 1 -->
+      <details>
+        <summary>The Yawning Portal (Adventuring Supplies)</summary>
+        <div class="shop-items">
+          <div class="item" data-price="50">
+            <img src="images/rope.jpg" alt="50ft Rope">
+            <h4>50ft Rope</h4>
+            <p>Sturdy hemp rope for climbing or tying up.</p>
+            <span>💰 50 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+          <div class="item" data-price="25">
+            <img src="images/torch.jpg" alt="Torch Pack">
+            <h4>Torch Pack</h4>
+            <p>10 torches to light your way.</p>
+            <span>💰 25 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+          <div class="item" data-price="300">
+            <img src="images/potion.jpg" alt="Potion of Speed">
+            <h4>Potion of Speed</h4>
+            <p>Grants haste effect for 1 minute.</p>
+            <span>💰 300 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+        </div>
+      </details>
+
+      <!-- Shop 2 -->
+      <details>
+        <summary>Wandmaker's Alley (Magic Items)</summary>
+        <div class="shop-items">
+          <div class="item" data-price="250">
+            <img src="images/wand_fireballs.jpg" alt="Wand of Fireball">
+            <h4>Wand of Fireball</h4>
+            <p>Casts Fireball spell once per day.</p>
+            <span>💰 250 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+          <div class="item" data-price="150">
+            <img src="images/wand_light.jpg" alt="Wand of Light">
+            <h4>Wand of Light</h4>
+            <p>Illuminates a room like a bright lantern.</p>
+            <span>💰 150 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+        </div>
+      </details>
+
+      <!-- Shop 3 -->
+      <details>
+        <summary>Blacksmith’s Forge</summary>
+        <div class="shop-items">
+          <div class="item" data-price="400">
+            <img src="images/steelplate_armor.jpeg" alt="Steel Plate Armor">
+            <h4>Steel Plate Armor</h4>
+            <p>Heavy armor giving +8 AC. Expensive but sturdy.</p>
+            <span>💰 400 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+          <div class="item" data-price="350">
+            <img src="images/axe.jpeg" alt="Battleaxe">
+            <h4>Battleaxe</h4>
+            <p>Deals 1d10 slashing damage. Perfect for warriors.</p>
+            <span>💰 350 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- MEDIUM CITY: Neverwinter -->
+  <section class="city" id="neverwinter">
+    <h3>🏰 Neverwinter</h3>
+    <div class="shops">
+
+      <!-- Shop 1 -->
+      <details>
+        <summary>Ironhoof Smithy (Weapons & Armour)</summary>
+        <div class="shop-items">
+          <div class="item" data-price="120">
+            <img src="images/sword1.png" alt="Longsword">
+            <h4>Longsword</h4>
+            <p>Reliable steel, 1d8 slashing damage.</p>
+            <span>💰 120 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+          <div class="item" data-price="250">
+            <img src="images/chainmail.png" alt="Chainmail Armour">
+            <h4>Chainmail Armour</h4>
+            <p>Durable armor granting +6 AC.</p>
+            <span>💰 250 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+        </div>
+      </details>
+
+      <!-- Shop 2 -->
+      <details>
+        <summary>The Arcane Lantern (Magic Items)</summary>
+        <div class="shop-items">
+          <div class="item" data-price="75">
+            <img src="images/potion.jpg" alt="Potion of Healing">
+            <h4>Potion of Healing</h4>
+            <p>Restores 2d4+2 HP.</p>
+            <span>💰 75 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+          <div class="item" data-price="200">
+            <img src="images/wand_lightning.jpeg" alt="Wand of Lightning">
+            <h4>Wand of Lightning</h4>
+            <p>Deals 3d6 lightning damage.</p>
+            <span>💰 200 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+        </div>
+      </details>
+
+      <!-- Shop 3 -->
+      <details>
+        <summary>Herbalist’s Hut</summary>
+        <div class="shop-items">
+          <div class="item" data-price="30">
+            <img src="images/herbs.jpg" alt="Healing Herbs">
+            <h4>Healing Herbs</h4>
+            <p>Used for potions or minor healing.</p>
+            <span>💰 30 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+          <div class="item" data-price="60">
+            <img src="images/potion2.png" alt="Potion of Strength">
+            <h4>Potion of Strength</h4>
+            <p>+2 Strength for 1 hour.</p>
+            <span>💰 60 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <!-- SMALL CITY: Phandalin -->
+  <section class="city" id="phandalin">
+    <h3>🏘️ Phandalin</h3>
+    <div class="shops">
+
+      <!-- Shop 1 -->
+      <details>
+        <summary>Trader’s Cart</summary>
+        <div class="shop-items">
+          <div class="item" data-price="10">
+            <img src="images/bread.png" alt="Loaf of Bread">
+            <h4>Loaf of Bread</h4>
+            <p>Simple food to restore minor health.</p>
+            <span>💰 10 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+          <div class="item" data-price="15">
+            <img src="images/apple.png" alt="Apple">
+            <h4>Apple</h4>
+            <p>Fresh fruit for a quick snack.</p>
+            <span>💰 15 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+        </div>
+      </details>
+
+      <!-- Shop 2 -->
+      <details>
+        <summary>Miner’s Supply</summary>
+        <div class="shop-items">
+          <div class="item" data-price="20">
+            <img src="images/pickaxe.jpg" alt="Pickaxe">
+            <h4>Pickaxe</h4>
+            <p>Essential for mining or excavation.</p>
+            <span>💰 20 Gold</span>
+            <button class="buy-btn">Add to Cart</button>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2024 My Bag of Holding</p>
+</footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
